@@ -27,7 +27,7 @@ Add it to your `opencode.json(c)`:
 }
 ```
 
-Pin a version with `"opencode-waitfor@0.2.1"` if you want reproducible setups. OpenCode installs the package on demand and reloads plugins when the config changes.
+Pin a version with `"opencode-waitfor@0.2.2"` if you want reproducible setups. OpenCode installs the package on demand and reloads plugins when the config changes.
 
 On OpenCode 1.x, use the `plugin` key instead of `plugins`, then restart opencode.
 
