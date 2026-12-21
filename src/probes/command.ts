@@ -15,7 +15,7 @@ export function commandProbe(
     return new Promise<ProbeResult>((res) => {
       const child = exec(
         command,
-        { cwd: opts.cwd, timeout: opts.timeoutMs, maxBuffer: 1024 * 1024 },
+        { cwd: opts.cwd, timeout: opts.timeoutMs, maxBuffer: 1024 * 1024, windowsHide: true },
         (err, stdout, stderr) => {
           signal.removeEventListener("abort", onAbort)
           const code =
